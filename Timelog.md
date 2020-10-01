@@ -9,6 +9,14 @@
 
 ## Week 1
 
+### 29 Sept 2020
+
+* *1 hour* Read about TVM https://arxiv.org/pdf/1802.04799.pdf
+
+### 29 Sept 2020
+
+* *1 hour* Read about STONNE https://arxiv.org/pdf/2006.07137.pdf
+
 ### 1 Oct 2020
 
 * *0.5 hour* Created Github repo
