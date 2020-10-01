@@ -21,6 +21,8 @@
 
 * *0.5 hour* Created Github repo
 * *0.5 hour* Create Overleaf account, add the dissertation template, and start exploring
+* *0.5 hour* Install and setup TVM. Use Docker next time
+
 ## 2 Oct 2020
 
 * *1 hour* Initial Meeting with supervisor 
