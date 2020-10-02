@@ -23,5 +23,5 @@
 
 ## 2 Oct 2020
 
-* *0.75 hour*[Survey of Accelerator Architectures for Deep Neural Networks](https://reader.elsevier.com/reader/sd/pii/S2095809919306356?token=68D10E9BD9B3F164832F8A6A4B33C214389E43957EDF89BD2035827549D00B60000A4E78EC71C88A4F88BBF723D9218A)
+* *0.75 hour* read [Survey of Accelerator Architectures for Deep Neural Networks](https://reader.elsevier.com/reader/sd/pii/S2095809919306356?token=68D10E9BD9B3F164832F8A6A4B33C214389E43957EDF89BD2035827549D00B60000A4E78EC71C88A4F88BBF723D9218A)
 * *1 hour* Initial Meeting with supervisor 
