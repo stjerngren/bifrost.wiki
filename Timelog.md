@@ -5,9 +5,7 @@
 * 2294692s
 * Jose Cano Reyes
 
-## Guidance
-
-## Week 1
+## Week 2
 
 ### 29 Sept 2020
 
