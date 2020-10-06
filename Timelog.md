@@ -32,3 +32,4 @@
 
 ## 6 Oct 2020
 * *0.5 hours* Meeting with José
+* *0.25 hours* Reinstall TVM because I am an imbecile and forgot LLVM
