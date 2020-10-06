@@ -34,3 +34,5 @@
 * *0.5 hours* Meeting with José
 * *0.25 hours* Reinstall TVM because I am an imbecile and forgot LLVM
 * *3 hours* Reinstall TVM again because of strange issues occurring. 1.5 hours spent building llvm from source: https://discuss.tvm.apache.org/t/macos-workarounds-formerly-llvm-10-on-macos-with-homebrew/7961
+* *0.50 hours* Compile and run ONNX model
+* *0.50 hours* Compile and run PyTorch model
