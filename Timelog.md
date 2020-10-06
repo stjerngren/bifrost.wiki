@@ -28,7 +28,7 @@
 
 ## 4 Oct 2020
 
-* *1 hours* Prepare a presentation for the next meeting
+* *2 hours* Prepare a presentation for the next meeting on TVM and STONNE. Look everything which is unclear.
 
 ## 6 Oct 2020
 * *0.5 hours* Meeting with José
