@@ -36,3 +36,9 @@
 * *3 hours* Reinstall TVM again because of strange issues occurring. 1.5 hours spent building llvm from source: https://discuss.tvm.apache.org/t/macos-workarounds-formerly-llvm-10-on-macos-with-homebrew/7961
 * *0.50 hours* Compile and run ONNX model
 * *0.50 hours* Compile and run PyTorch model
+
+## 9 Oct 2020
+
+* *1 hours* Get started with tensor expressions. More digging has to be done to understand what is actually going on. Will STONNE work with llvm??
+* *0.5 hours* Start Looking at external libraries and realise that it only shows the API for using an external lib and not actually how to write one. I will have to read through the TVM source code to actually understand what is going on. 
+* *1 hours* Reinstall TVM (and build llvm from source again...) and mess around a bit with OpenCL
