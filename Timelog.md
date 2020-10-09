@@ -43,3 +43,4 @@
 * *0.5 hours* Start Looking at external libraries and realise that it only shows the API for using an external lib and not actually how to write one. I will have to read through the TVM source code to actually understand what is going on. 
 * *1 hours* Reinstall TVM (and build llvm from source again...) and mess around a bit with OpenCL
 * *1 hours* Start reading about [Relay IR](https://tvm.apache.org/docs/dev/relay_intro.html) to see what the tensor expressions are actually compiled down into. Computational graphs are a bit weird...
+* *2 hours* Try to understand how to [generate code](https://tvm.apache.org/docs/faq.html) to drive an arbitrary accelerator 
