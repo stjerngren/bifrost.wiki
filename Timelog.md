@@ -44,3 +44,7 @@
 * *1 hours* Reinstall TVM (and build llvm from source again...) and mess around a bit with OpenCL
 * *1 hours* Start reading about [Relay IR](https://tvm.apache.org/docs/dev/relay_intro.html) to see what the tensor expressions are actually compiled down into. Computational graphs are a bit weird...
 * *2 hours* Try to understand how to [generate code](https://tvm.apache.org/docs/faq.html) to drive an arbitrary accelerator 
+
+## 10 Oct 2020
+
+* *0.50 hours* Started looking at a potential way to implement a Python API for the project
