@@ -48,3 +48,8 @@
 ## 10 Oct 2020
 
 * *0.50 hours* Started looking at a potential way to implement a Python API for the project
+
+## 11 Oct 2020
+* *2.0 hours* Exploring VTA and seeing if the structure can be used for the project
+* *1.0 hours* Digging through TVM to understand how Cython is used and how the C api is called from the python tam implementation
+* *2.0 hours* Started experimenting with a Python package to house the project and looked at how to design the API
