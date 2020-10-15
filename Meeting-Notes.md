@@ -38,4 +38,11 @@ The plan for next week is to get to grips with TVM, José sent me an email with 
 3. Get familiar with how TVM can translate high level descriptors of tensor operations to intermediary representations.
 4. Explore how TVM can connect to external libraries.
 
+### Third Meeting (13 Oct 2020)
+
+#### Minutes
+In this meeting I outlined the work I had completed in the previous week, with a brief description of the Python API I envision and a general plan on how to proceed with the project. I also shared with Jose the date of my surgery (10th of November 2020). We will skip that week and reconvene the week after. Jose has also contacted the team STONNE team and said that I will have access as soon as possible.
+
+#### Plan
+Dive deeper into the implementation of VTA and see how this ca be leveraged in the Python api implementation.
 
