@@ -57,3 +57,5 @@
 ## 13 Oct 2020
 * *0.5 hours* Meeting with José
 
+## 16 Oct 2020
+* *3 hours* Trying to get Stonne and PyTorch build on Mac OS... oof... no dice so far
