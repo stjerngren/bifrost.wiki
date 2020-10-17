@@ -58,8 +58,8 @@
 * *0.5 hours* Meeting with José
 
 ## 16 Oct 2020
-* *3 hours* Trying to get Stonne and PyTorch build on Mac OS... oof... no dice so far
-* *2 hours* IT WORKED IT WORKED. For some reason the third party dependencies did not work for Mac. This was solved by cloning the official pytorch repo and copying over the third party files from there.
+* *3 hours* Trying to get Stonne and PyTorch build on Mac OS...  no dice so far
+* *2 hours* IT WORKED IT WORKED. For some reason the third party dependencies did not work for Mac. This was solved by cloning the official pytorch repo and copying over the third party files from there. EDIT: It now fails very late in the build instead..
 
 
 
