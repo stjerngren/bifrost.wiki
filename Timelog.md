@@ -62,4 +62,19 @@
 * *2 hours* IT WORKED IT WORKED. For some reason the third party dependencies did not work for Mac. This was solved by cloning the official pytorch repo and copying over the third party files from there. EDIT: It now fails very late in the build instead..
 
 
+## 17 Oct 2020
+* *3 hours* Get a lot of new errors, but slowly making progress
+* *1 hour* Successfully build PyTorch, but stone_connection refuses to build
 
+## 18 Oct 2020
+* *1 hour* Try to mess around with stonne connection
+
+
+## 19 Oct 2020
+* *3 hours* Install Linux on my MacBook. Why does nothing work?
+* *2 hour* recompile Pytorch and get the same error as on Mac OS
+* *2 hour* Go back to Mac, change everything absolute paths, recompile pytorch, reinstall Xcode, reinstall brew and all c++ components, and remove all spaces in paths. Everything finally works and I have no idea which part did it. 
+
+
+## 30 Oct 2020
+* *0.5 hours* Meeting with Jose
