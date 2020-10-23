@@ -76,5 +76,8 @@
 * *2 hour* Go back to Mac, change everything absolute paths, recompile pytorch, reinstall Xcode, reinstall brew and all c++ components, and remove all spaces in paths. Everything finally works and I have no idea which part did it. 
 
 
-## 30 Oct 2020
+## 20 Oct 2020
 * *0.5 hours* Meeting with Jose
+
+## 20 Oct 2020
+* *4 hours* Debug why STONNE keeps segfaulting for no reason. I manage to solve this by recompiling and checking out the errors. STONNE has several instances of std::string "somestring" + ant_int. This does not concatenate the int to string, but instead actually performs pointer arithmetic. This is not an issue unless the int causes the pointer to go out of bounds causing a segfault. Should probably write an email to Paco about this.
