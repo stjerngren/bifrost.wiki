@@ -51,7 +51,7 @@
 
 ## 11 Oct 2020
 * *2.0 hours* Exploring VTA and seeing if the structure can be used for the project
-* *1.0 hours* Digging through TVM to understand how Cython is used and how the C api is called from the python tam implementation
+* *1.0 hours* Digging through TVM to understand how Cython is used and how the C api is called from the python tvm implementation
 * *2.0 hours* Started experimenting with a Python package to house the project and looked at how to design the API
 
 ## 13 Oct 2020
@@ -79,5 +79,21 @@
 ## 20 Oct 2020
 * *0.5 hours* Meeting with Jose
 
-## 20 Oct 2020
+## 22 Oct 2020
 * *4 hours* Debug why STONNE keeps segfaulting for no reason. I manage to solve this by recompiling and checking out the errors. STONNE has several instances of std::string "somestring" + ant_int. This does not concatenate the int to string, but instead actually performs pointer arithmetic. This is not an issue unless the int causes the pointer to go out of bounds causing a segfault. Should probably write an email to Paco about this.
+
+## 23 Oct 2020
+* *3 hours*  Build torch_stonne and figure out the ArrayRef<long int> to ExpandingArray<2>. Turns out that strict compiler rules does not allow this to happen as ExpandingArray technically only works as a wrapper class of ArrayRef<long long> and not <long int>. Emailed Paco about this
+
+## 24 Oct 2020
+* *1 hours*  Build PyTorch 1.7 instead because torch_stonne failing. Torch_stonne seems to work now.
+
+## 25 Oct 2020
+* *3 hours* Started looking at how to implement relay operators for STONNE.
+
+## 26 Oct 2020
+* *1 hours* Started reading about ctypes to see how the c++ functions of STONNE can be invoked for the relay operators. This might however be the wrong way to go about it as tvm seems to have an automatic mechanism for this when you add a new target type.
+* *3 hours* Keep digging through operator libraries for VTA and Bifrost to try understanding what is actually going on.
+
+## 27 Oct 2020
+* *0.5 hours* Meeting with Jose
