@@ -44,5 +44,12 @@ The plan for next week is to get to grips with TVM, José sent me an email with 
 In this meeting I outlined the work I had completed in the previous week, with a brief description of the Python API I envision and a general plan on how to proceed with the project. I also shared with Jose the date of my surgery (10th of November 2020). We will skip that week and reconvene the week after. Jose has also contacted the team STONNE team and said that I will have access as soon as possible.
 
 #### Plan
-Dive deeper into the implementation of VTA and see how this ca be leveraged in the Python api implementation.
+Dive deeper into the implementation of VTA and see how this can be leveraged in the Python api implementation.
 
+### Fourth Meeting (20 Oct 2020)
+Outlined how I started working on VTA and then switched over STONNE as I tried to build it. Still had some problems with building some parts of STONNE. 
+
+#### Plan
+Make sure that STONNE builds without issues and then start diving through the architecture to see how that would fit together with TVM.
+
+### Fifth Meeting (27 Oct 2020)
