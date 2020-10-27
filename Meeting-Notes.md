@@ -47,7 +47,7 @@ In this meeting I outlined the work I had completed in the previous week, with a
 Dive deeper into the implementation of VTA and see how this can be leveraged in the Python api implementation.
 
 ### Fourth Meeting (20 Oct 2020)
-Outlined how I started working on VTA and then switched over STONNE as I tried to build it. Still had some problems with building some parts of STONNE. 
+Outlined how I started working on VTA and then switched over STONNE as I tried to build it. Still had some problems with building some parts of STONNE. Jose suggested I shouldn't dive to deep into the actual architecture of STONNE and instead see it as an API.
 
 #### Plan
 Make sure that STONNE builds without issues and then start diving through the architecture to see how that would fit together with TVM.
