@@ -97,3 +97,9 @@
 
 ## 27 Oct 2020
 * *0.5 hours* Meeting with Jose
+
+## 28 Oct 2020
+* *1 hours* Prepare discussion topic for meeting with Perry
+
+## 29 Oct 2020
+* *3 hours * Figured out how to register a C library into TVM and how to expose these into python. This was found under tvm/apps/extension. I can not find any documentation which links here...
