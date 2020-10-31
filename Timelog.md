@@ -103,3 +103,7 @@
 
 ## 29 Oct 2020
 * *3 hours * Figured out how to register a C library into TVM and how to expose these into python. This was found under tvm/apps/extension. I can not find any documentation which links here...
+
+## 31 Oct 2020
+* *0.75 hours * Spoke with Perry about the way TVM works. The main idea from the call was that one possible approach to tackling the issue is by just implementing one operator on STONNE and then running the rest on x86. Then slowly iterating on this process and adding more and more operators 
+
