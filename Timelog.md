@@ -109,3 +109,4 @@
 
 ## 1 Nov 2020
 * *4 hours* Started the process of adding stonne as an external library so that I can run it as a coprocessor to x86. Of course TVM external libs can not take advantage of TVM features but it is a start as a proof of concept. I have started with adding conv2d
+* *1 hours* Update from the last part, I believe the python part to be finished but I have to add the TVM packed functions in C++ to see if this actually works
