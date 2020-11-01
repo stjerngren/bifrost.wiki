@@ -107,3 +107,5 @@
 ## 31 Oct 2020
 * *0.75 hours * Spoke with Perry about the way TVM works. The main idea from the call was that one possible approach to tackling the issue is by just implementing one operator on STONNE and then running the rest on x86. Then slowly iterating on this process and adding more and more operators 
 
+## 1 Nov 2020
+* *4 hours* Started the process of adding stonne as an external library so that I can run it as a coprocessor to x86. Of course TVM external libs can not take advantage of TVM features but it is a start as a proof of concept. I have started with adding conv2d
