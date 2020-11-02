@@ -113,4 +113,5 @@
 
 ## 2 Nov 2020
 * *1 hours* The C++ bridge for conv2d seems ready (at least it compiles...). TVM can however not find the packed function
+* *1 hours* The library loads, but STONNE is not linking properly. Will have to look over the Makefile when I wake up later today. I am probably not linking the library properly
 
