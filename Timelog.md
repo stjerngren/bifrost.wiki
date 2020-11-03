@@ -114,4 +114,8 @@
 ## 2 Nov 2020
 * *1 hours* The C++ bridge for conv2d seems ready (at least it compiles...). TVM can however not find the packed function
 * *1 hours* The library loads, but STONNE is not linking properly. Will have to look over the Makefile when I wake up later today. I am probably not linking the library properly
+* *1 hours* Did a quick and ugly solution. Now it just builds all STONNE files every time.
+
+## 3 Nov 2020 
+* *3 hours* I had to figure out why TVM spits out strange error every time I try to run the convolutions.Turns out it is very finicky about inputs and outputs and will not tell you if your types are wrong. Also (kind of) figured out how tiles work in STONNE. Now STONNE runs the convolutions but the data which TVM reads back is complete gibberish. I imagine the DLTensor type is to blame and I am not wrapping my data properly.
 
