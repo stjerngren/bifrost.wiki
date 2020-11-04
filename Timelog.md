@@ -119,3 +119,10 @@
 ## 3 Nov 2020 
 * *3 hours* I had to figure out why TVM spits out strange error every time I try to run the convolutions.Turns out it is very finicky about inputs and outputs and will not tell you if your types are wrong. Also (kind of) figured out how tiles work in STONNE. Now STONNE runs the convolutions but the data which TVM reads back is complete gibberish. I imagine the DLTensor type is to blame and I am not wrapping my data properly.
 
+## 4 Nov 2020
+* *0.5 hours* Meeting with Jose
+
+
+## 5 Nov 2020
+* *2 hours* Cleaning up STONNE file structure and create a fork. Also started writing a very simple shell script to automatically deploy everything
+
