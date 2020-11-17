@@ -126,3 +126,25 @@
 ## 5 Nov 2020
 * *2 hours* Cleaning up STONNE file structure and create a fork. Also started writing a very simple shell script to automatically deploy everything
 
+## 6 Nov 2020
+* *2 hours* TVM and STONNE folders cleaned up
+
+## 10 Nov 2020
+* *6 hours* Trying to dig for DLTensor documentation but nothing works.
+
+## 11 Nov 2020
+Partial glossectomy, fun times.
+
+## 15 Nov 2020
+* *3 hours* Figure out how the data is stored in a DLTensor, neat
+
+## 16 Nov 2020
+
+* *3 hours* Manage to print out DlTensor data for input data and kernel, even better
+
+## 17 Nov 2020
+
+* *3 hours* Start building a TVM dltensor converter for STONNE
+
+
+
