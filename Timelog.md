@@ -5,8 +5,6 @@
 * 2294692s
 * José Cano Reyes
 
-## Week 2
-
 ### 29 Sept 2020
 
 * *1 hours* Read about TVM https://arxiv.org/pdf/1802.04799.pdf
