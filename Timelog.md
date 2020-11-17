@@ -148,3 +148,5 @@ Partial glossectomy, fun times.
 * *1 hours* Spoke with Paco who gave me some pointers on how to format the memory for dltensors and conv2d works perfectly now! I just can't figure out how to get TVM to actually read the output instead of just printing garbage.
 * *0.5 hours* Conv2d works perfectly without issues now.
 
+## 18 Nov 2020
+* *0.5 hours* Identify issues and register these.
