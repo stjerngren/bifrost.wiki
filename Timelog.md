@@ -145,6 +145,6 @@ Partial glossectomy, fun times.
 ## 17 Nov 2020
 
 * *3 hours* Start building a TVM dltensor converter for STONNE
-
+* *1 hours* Spoke with Paco who gave me some pointers on how to format the memory for dltensors and conv2d works perfectly now! I just can't figure out how to get TVM to actually read the output instead of just printing garbage.
 
 
