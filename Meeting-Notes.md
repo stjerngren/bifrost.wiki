@@ -53,3 +53,6 @@ Outlined how I started working on VTA and then switched over STONNE as I tried t
 Make sure that STONNE builds without issues and then start diving through the architecture to see how that would fit together with TVM.
 
 ### Fifth Meeting (27 Oct 2020)
+
+### Sixth Meeting (4 Nov 2020)
+
