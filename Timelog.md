@@ -148,3 +148,4 @@ Partial glossectomy, fun times.
 
 ## 18 Nov 2020
 * *0.5 hours* Identify issues and register these.
+* *1 hours* Refactor the whole repo to make it cleaner and more sensible. The TVM_STONNE connection is now called ABACUS
