@@ -151,3 +151,11 @@ Partial glossectomy, fun times.
 * *1 hours* Refactor the whole repo to make it cleaner and more sensible. The TVM_STONNE connection is now called ABACUS
 * *0.5 hours* Start adding a way to configure the simulator  
 * *1 hours* Started working on sparsity support for conv2d
+
+## 20 Nov 2020
+* *0.75 hours* Meeting with Jose and Perry
+* *1 hours* Read about autoTVM
+
+## 21 Nov 2020
+* *1 hours* Work on implementing sparse 2d convolutions 
+
