@@ -56,3 +56,4 @@ Make sure that STONNE builds without issues and then start diving through the ar
 
 ### Sixth Meeting (4 Nov 2020)
 
+### Seventh Meeting (20 Nov 2020)
