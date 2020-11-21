@@ -5,8 +5,6 @@
 * 2294692s
 * Jose Cano Reyes
 
-## Week 2
-
 
 ### Initial Meeting (1 Oct 2020)
 #### Minutes
