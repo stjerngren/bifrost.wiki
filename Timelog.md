@@ -159,3 +159,5 @@ Partial glossectomy, fun times.
 ## 21 Nov 2020
 * *1 hours* Work on implementing sparse 2d convolutions 
 
+## 22 Nov 2020
+* *1 hours* Added im2col to support sparse convolutions
