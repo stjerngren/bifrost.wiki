@@ -161,3 +161,7 @@ Partial glossectomy, fun times.
 
 ## 22 Nov 2020
 * *1 hours* Added im2col to support sparse convolutions
+
+## 23 Nov 2020
+* *1 hours* Finish the sparse convolution code. Why does this segfault?
+* *1 hours* Configuring the simulator from python now possible
