@@ -51,7 +51,19 @@ Outlined how I started working on VTA and then switched over STONNE as I tried t
 Make sure that STONNE builds without issues and then start diving through the architecture to see how that would fit together with TVM.
 
 ### Fifth Meeting (27 Oct 2020)
+I finally got the hang of STONNE now and explained to Jose that it works in a bit of an unexpected manner. I explained some bug fixing I had done in STONNE and Jose pointed out that I should not spend too much time on that kind of issues, those are Paco's responsibility and not mine. I also explained a plan on how to add a new backend to TVM.
 
+#### Plan
+* Dig through the VTA implementation and see if I can get a hang to that.
+* Book a meeting with Perry and discuss how exactly the operators work
+* Implement basic operators like convolutions if I can
+ 
 ### Sixth Meeting (4 Nov 2020)
+Outlined my meeting with Perry to Jose who suggested I treat stonne as an x86 coprocessor. This would involve me adding stonne as an external library. I now started my first basic basic implementation of a convolution, but I don't understand DlTesnros and all the data comes out super weird. At least Stonne is called properly.
+#### Plan
+* Fix the DLTensor issue
 
 ### Seventh Meeting (20 Nov 2020)
+Meeting with both Jose and Perry. This was the first meeting since my surgery and I outlined the lack of progress which had been made. I had however figured out the DLTensors and got convolutions working. The main question now is what was the next step in the project? At the end of the project we decided that I should focus on implementing a way to config stonne from python and then hook up the convolutions to autoTVM. This would show what kind of tuning could automatically be done. I was also to ask Paco if the costs for changing the data flow was considered. 
+
+### Eigth Meeting (24 Nov 2020)
