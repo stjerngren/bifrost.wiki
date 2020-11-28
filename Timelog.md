@@ -165,3 +165,13 @@ Partial glossectomy, fun times.
 ## 23 Nov 2020
 * *1 hours* Finish the sparse convolution code. Why does this segfault?
 * *1 hours* Configuring the simulator from python now possible
+
+## 24 Nov 2020
+* *0.5 hours* Meeting with Jose
+
+## 25 Nov 2020
+* *1 hours* Read through Maeri paper again
+
+## 28 Nov 2020
+* *1 hours* Added tile configurator generator and fixed bugs with the architecture generator
+
