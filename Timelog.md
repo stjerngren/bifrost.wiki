@@ -175,3 +175,22 @@ Partial glossectomy, fun times.
 ## 28 Nov 2020
 * *1 hours* Added tile configurator generator and fixed bugs with the architecture generator
 
+## 2 Dec 2020
+* *0.5 hours* Meeting with Jose
+
+## 4 Dec 2020
+* *4 hours* Read through source code to understand see where I could add in a custom measure to the tuning process.
+
+## 8 Dec 2020
+* *2 hours* Try to follow the x86 tuning tutorial to understand how it works.
+* *2 hours* Try adding knobs, but nothing works.
+* *2 hours* Figured out how to add knobs to the right place.
+
+## 9 Dec 2020
+* *2 hours* Some tuning seems to happen, but not sure if this is right?
+* *2 hours* Identify the flops issue.
+* *2 hours* Tuning seems to work, but crashes on schedule.
+* *2 hours* Read about how schedules work in tvm.
+
+## 10 Dec 2020
+* *0.5 hours* Meeting with Jose
