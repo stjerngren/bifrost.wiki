@@ -66,4 +66,11 @@ Outlined my meeting with Perry to Jose who suggested I treat stonne as an x86 co
 ### Seventh Meeting (20 Nov 2020)
 Meeting with both Jose and Perry. This was the first meeting since my surgery and I outlined the lack of progress which had been made. I had however figured out the DLTensors and got convolutions working. The main question now is what was the next step in the project? At the end of the project we decided that I should focus on implementing a way to config stonne from python and then hook up the convolutions to autoTVM. This would show what kind of tuning could automatically be done. I was also to ask Paco if the costs for changing the data flow was considered. 
 
-### Eigth Meeting (24 Nov 2020)
+### Eighth Meeting (24 Nov 2020)
+
+### Ninth Meeting (2 Dec 2020)
+Mentioned to Jose how this had been my least productive meeting week so far due to all AEs. This was fine. The aim now was to find the next little slice to focus on and this was narrowed down to adding two things:
+* Figure out how to add a tuning knob
+* Get this to tune using latency 
+
+### 10th Meeting (10 Dec 2020)
