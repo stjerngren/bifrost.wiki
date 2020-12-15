@@ -201,3 +201,4 @@ Funeral
 ## 15 Dec 2020
 * *0.5 hours* Meeting with Jose
 * *1.5 hours* Make sure that I can both use both configs and tuning
+* *1.5 hours* Trying to fix local RPC runner to no avail
