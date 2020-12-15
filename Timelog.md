@@ -194,3 +194,10 @@ Partial glossectomy, fun times.
 
 ## 10 Dec 2020
 * *0.5 hours* Meeting with Jose
+
+## 11-13 Dec 2020
+Funeral
+
+## 15 Dec 2020
+* *0.5 hours* Meeting with Jose
+* *1.5 hours* Make sure that I can both use both configs and tuning
