@@ -205,3 +205,10 @@ Funeral
 
 ## 16 Dec 2020
 * *2 hours* Figuring out how to upload remote path to local runner
+
+## 17 Dec 2020
+
+## 18 Dec 2020
+
+## 21 Dec 2020
+
