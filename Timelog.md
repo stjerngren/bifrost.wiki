@@ -205,10 +205,21 @@ Funeral
 
 ## 16 Dec 2020
 * *2 hours* Figuring out how to upload remote path to local runner
+* *2 hours* To not change in TVM a lot of custom functions have to be defined. Start thinking about how to do this in abacus.
+* *2 hours* Get strange error when uploading lib file. It is too short??
 
 ## 17 Dec 2020
+* *2 hours* Find the lib file issue... Use remote.load_module and not remote.upload. This means I have been looking in the wring place.
+* *2 hours* Write a draft status report
 
 ## 18 Dec 2020
+* *0.5 hours* Correct draft status report
+* *2 hours* Write a custom Localbuild function... many many errors
+* *1 hours* Go back and read some documentation and achieve nothing
 
 ## 21 Dec 2020
+* *2 hours* Rewrite the RPC runner
+* *2 hours* Fix the conv opt 2d file! It now uses correctly, but still based on latency. Will have to add a custom measurment and then my goals set for this week have been achieved.
 
+## 22 Dec 2020
+* *0.5 hours* Meeting with Jose
