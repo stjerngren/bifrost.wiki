@@ -74,5 +74,19 @@ Mentioned to Jose how this had been my least productive meeting week so far due 
 * Get this to tune using latency 
 
 ### 10th Meeting (10 Dec 2020)
+Showed Jose how I managed to get tuning knobs added for the number of multipliers and tried to start tuning. A few problems were identified and discussed:
+1. Graph level tuning is attempted and crashes. - The solution we came up with was simply to turn this off for now as we are mostly interested in tuning for the hardware.
+2. Should the tiles be tuned in the schedule. - No, compute is fine for now because of 1.
+3. Flops are measured. - Add something which fixes the error, but ignore this aspect. We are not tuning based on the flops anyway.
+The goal for next week is to fix the issues I had and a callback for custom measurements.
+
 
 ### 11th Meeting (15 Dec 2020)
+I had done no work since the last meeting as I had attended a sudden funeral over the weekend.
+But the following goals were set (and carried over from the week before):
+* Fix tuning so it actually runs on the RPC device
+* Write the status report
+* Add the callback for custom measurements.
+
+
+### 12th Meeting (22 Dec 2020)
