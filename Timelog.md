@@ -220,6 +220,7 @@ Funeral
 ## 21 Dec 2020
 * *2 hours* Rewrite the RPC runner
 * *2 hours* Fix the conv opt 2d file! It now uses correctly, but still based on latency. Will have to add a custom measurment and then my goals set for this week have been achieved.
+* *4 hours* Add custom cost measurements
 
 ## 22 Dec 2020
 * *0.5 hours* Meeting with Jose
