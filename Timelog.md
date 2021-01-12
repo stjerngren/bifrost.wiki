@@ -224,3 +224,7 @@ Funeral
 
 ## 22 Dec 2020
 * *0.5 hours* Meeting with Jose
+
+## 12 Dec 2020
+* *3 hours* Clean up code
+* *2 hours* Work on improving the cost function
