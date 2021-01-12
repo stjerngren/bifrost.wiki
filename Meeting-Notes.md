@@ -90,3 +90,8 @@ But the following goals were set (and carried over from the week before):
 
 
 ### 12th Meeting (22 Dec 2020)
+I showed Jose that tuning of hardware properties was now possible. It was decided for next time that I would finish a proper implementation and see if I can implement something like measuring the number of cycles.
+* Wrap up for Christmas holiday
+
+
+### 13th Meeting (13 Jan 2021)
