@@ -233,3 +233,4 @@ Funeral
 ## 13 Jan 2021
 * *3 hours* Unsuccessfully tried to fix bug...
 * *0.5 hours* Meeting with Jose
+* *3 hours* I have identified a potnetial cause of the bug. The architecture does not seem to configure as expected and the simulator object breaks. Will need to investigate why this is the case.
