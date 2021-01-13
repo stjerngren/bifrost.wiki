@@ -229,3 +229,7 @@ Funeral
 * *3 hours* Clean up code
 * *2 hours* Work on improving the cost function
 * *3 hours* Found a new bug which breaks the custom cost function oh no. Need to fix this ASAP
+
+## 13 Dec 2020
+* *3 hours* Unsuccessfully tried to fix bug...
+* *0.5 hours* Meeting with Jose
