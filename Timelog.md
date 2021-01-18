@@ -234,3 +234,14 @@ Funeral
 * *3 hours* Unsuccessfully tried to fix bug...
 * *0.5 hours* Meeting with Jose
 * *3 hours* I have identified a potnetial cause of the bug. The architecture does not seem to configure as expected and the simulator object breaks. Will need to investigate why this is the case.
+
+## 15 Jan 2021
+* *1 hours* Reading autoTVM documentation to try and understand how generated code is run on hardware
+
+## 17 Jan 2021
+* *2 hours* Took notes on STONNE, TVM, and autoTVM papers and consolidated these for the background chapter
+* *2 hours* Poked about in TVM to see if I could find the bug. Founder another bug where the architecture keeps changing in (unexpected) manners. For some reason it resets over and over.
+
+## 18 Jan 2021
+* *2 hours *Found and fixed the bug, huzzah *\
+* *2 hours * Started building the stonne stats reporting tool. This is triggered when archictecture.tune == true 
