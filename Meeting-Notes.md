@@ -96,3 +96,5 @@ I showed Jose that tuning of hardware properties was now possible. It was decide
 
 ### 13th Meeting (13 Jan 2021)
 Brief recap about what I have done over Christmas (which was not a great amount). I told Jose about the bug I found and we agreed this would be the main priority for me to fix over next week. We also agreed that I am to invite Perry to the next meeting to brainstorm experiments I could conduct (if I manage to fix the bug that is...)
+
+### 14th Meeting (20 Jan 2021)
