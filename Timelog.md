@@ -244,4 +244,5 @@ Funeral
 
 ## 18 Jan 2021
 * *2 hours *Found and fixed the bug, huzzah *\
-* *2 hours * Started building the stonne stats reporting tool. This is triggered when archictecture.tune == true 
+* *2 hours * Started building the stonne stats reporting tool. This is triggered when archictecture.tune == true * 
+* *1 hours * Figured out where to put costs reporting in C++. Will finish the last parts tomorrow
