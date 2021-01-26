@@ -98,3 +98,8 @@ I showed Jose that tuning of hardware properties was now possible. It was decide
 Brief recap about what I have done over Christmas (which was not a great amount). I told Jose about the bug I found and we agreed this would be the main priority for me to fix over next week. We also agreed that I am to invite Perry to the next meeting to brainstorm experiments I could conduct (if I manage to fix the bug that is...)
 
 ### 14th Meeting (20 Jan 2021)
+I started the meeting with telling Jose that the bridge is now basically finished and that I can now hardware parameters for convolutional layers based on cycles. Jose asked me to clarify why I had taken the approach with reporting cycles instead of latency and I clarified that latency would be misleading. More complex architectures (such as architectures with more multipliers and accumulators) take longer to simulate, even though they might actually be efficient (i.e. they are able to achieve the same result in fewer cycles). Jose then I suggested I get a lit of all possible parameters to tune to see if we can come up with something better.
+
+Perry then joined the meeting and after hearing the progress he suggested that I compare different accelerator designs and identify their potential configurable parameters and then explore this parameter space. He also suggested I look at (if possible) a constant architecture for all layers (instead of the hardware being tuned differently for each layer). 
+
+A potential starting point identified was tuning a single convolutional layer. Jose's input was that we want to show how to exploit the connection and a much smaller toy example would be the best way to show this proof of concept. 
