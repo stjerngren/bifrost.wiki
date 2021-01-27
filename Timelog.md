@@ -250,3 +250,7 @@ Funeral
 ## 19 Jan 2021
 
 * *2 hours * Added a new custom cost function which uses JSON files to transmit data back and forth
+
+
+## 27 Jan 2021
+* *0.5 hours* Meeting with Jose
