@@ -283,3 +283,5 @@ Funeral
 ## 3 Feb 2021
 * *0.5 hours* Meeting with Jose
 
+## 4 Feb 2021
+* *1 hours * Add in new version of stonne
