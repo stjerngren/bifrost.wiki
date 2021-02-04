@@ -285,3 +285,4 @@ Funeral
 
 ## 4 Feb 2021
 * *1 hours * Add in new version of stonne
+* *1 hours * Made the C compilation better
