@@ -250,7 +250,36 @@ Funeral
 ## 19 Jan 2021
 
 * *2 hours * Added a new custom cost function which uses JSON files to transmit data back and forth
+* *2 hours * Iron out JSON CPP bugs
 
+## 19 Jan 2021
+* *2 hours * Added a new custom cost function which uses JSON files to transmit data back and forth
+
+## 24 Jan 2021
+* *2 hours * Remove old code
+
+## 25 Jan 2021
+* *4 hours * Add mobile nets and alexnet
+
+## 25 Jan 2021
+* *0.5 hours* Meeting with Jose
+
+## 26 Jan 2021
+* *1 hours * Write on README
+* *6 hours* Turn into a package
 
 ## 27 Jan 2021
+* *3 hours * Reinstall TVM and Xcode
+* *3 hours* Fix bugs in package
+
+## 28 Jan 2021
+* *4 hours * Bifrost attuning bug
+
+## 2 Feb 2021
+* *2 hours* Add testbed and test functions
+* *1 hours * Bifrost attuning crash after 10 seconds bug fix
+* *1 hours * Write on README
+
+## 3 Feb 2021
 * *0.5 hours* Meeting with Jose
+
