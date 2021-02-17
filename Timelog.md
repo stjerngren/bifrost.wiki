@@ -286,3 +286,38 @@ Funeral
 ## 4 Feb 2021
 * *1 hours * Add in new version of stonne
 * *1 hours * Made the C compilation better
+
+## 5 Feb 2021
+* *0.2 hours* Fix config bug
+* *1.5 hours* Add in all new parameters to architecture config
+
+## 6 Feb 2021
+* *3 hours * Add dense layers and corresponding test suite 
+* *1 hours * Add batch matmul and sparse dense outline
+* *0.75 hours * Add SIGMA and Maeri tests
+
+## 7 Feb 2021
+* *0.5 hours * Change linker output for STONNE
+* *1 hours * Complete FC tile support
+
+## 8 Feb 2021
+* *2 hours * Update tile tuner constraints
+
+## 9 Feb 2021
+* *2.5 hours * Map maeri parameter space
+* *0.5 hours * Fix the hash bug
+
+## 10 Feb 2021
+* *0.5 hours* Meeting with Jose
+* *0.5 hours * Add a way to count cycles, this is still kind of janky
+
+## 11 Feb 2021
+* *0.75 hours * Whoops tile configs loaded backwards, debug and fix this.
+
+## 13 Feb 2021
+* *0.75 hours * Fix the tile path bug
+
+## 17 Feb 2021
+* *2 hours* Expose psums in STONNE
+* *2 hours* Write latte 2021 draft
+* *1 hours* Meeting with Jose and Perry for Latte 2021
